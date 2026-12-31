@@ -1,0 +1,10 @@
+Timestamp (UTC): 2026-12-30T13:55:07.033615+00:00
+Platform: Windows-11-10.0.26300-SP0
+Python: 3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)] (C:\Users\acer\AppData\Local\Programs\Python\Python313\python.exe)
+Git: NOT INSTALLED / UNAVAILABLE (TimeoutExpired)
+iverilog: NOT INSTALLED / UNAVAILABLE (FileNotFoundError)
+vvp: NOT INSTALLED / UNAVAILABLE (FileNotFoundError)
+verilator: NOT INSTALLED / UNAVAILABLE (FileNotFoundError)
+yosys: NOT INSTALLED / UNAVAILABLE (FileNotFoundError)
+gtkwave: NOT INSTALLED / UNAVAILABLE (FileNotFoundError)
+riscv64-unknown-elf-gcc: NOT INSTALLED / UNAVAILABLE (FileNotFoundError)

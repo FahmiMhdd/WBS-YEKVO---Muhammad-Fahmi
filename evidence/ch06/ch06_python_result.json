@@ -1,0 +1,63 @@
+{
+  "chapter": "CH06",
+  "wbs": "PR-D1.06",
+  "seed": 20260601,
+  "anchor_word_0x00C283B3": {
+    "fields": {
+      "opcode": 51,
+      "rd": 7,
+      "funct3": 0,
+      "rs1": 5,
+      "rs2": 12,
+      "funct7": 0
+    },
+    "decode": {
+      "alu_op": 0,
+      "op_b_imm": 0,
+      "valid": 1,
+      "illegal": 0
+    },
+    "alu_result": 18
+  },
+  "roundtrip_r_type_tested": 200,
+  "mutants_9_of_9_detected": {
+    "rs1_from_24_20": {
+      "detected": true,
+      "signature": "0x00C283B3: obs rs1=12 exp rs1=5"
+    },
+    "wrong_rd_slice": {
+      "detected": true,
+      "signature": "0x00C283B3: obs rd=16 exp rd=7"
+    },
+    "ignore_funct7_f3_000": {
+      "detected": true,
+      "signature": "0x40C283B3: obs alu_op=0 (ADD) exp=1 (SUB)"
+    },
+    "sra_as_srl": {
+      "detected": true,
+      "signature": "OP SRA: obs alu_op=6 (SRL) exp=7 (SRA)"
+    },
+    "drop_b_inst7": {
+      "detected": true,
+      "signature": "0x002080E3: obs imm_B=0x00000000 exp=0x00000800"
+    },
+    "forget_bj_zero": {
+      "detected": true,
+      "signature": "B-type imm[0]=1 violates alignment invariant"
+    },
+    "zero_extend_imm": {
+      "detected": true,
+      "signature": "0xFFF28293: obs imm_I=0x00000FFF exp=0xFFFFFFFF"
+    },
+    "accept_bad_slli": {
+      "detected": true,
+      "signature": "Bad SLLI funct7=0100000 accepted with illegal=0"
+    },
+    "mark_load_illegal": {
+      "detected": true,
+      "signature": "LOAD opcode falsely flagged as arithmetic illegal=1"
+    }
+  },
+  "end_to_end_word_to_alu_cases": 7,
+  "overall_status": "PASS"
+}

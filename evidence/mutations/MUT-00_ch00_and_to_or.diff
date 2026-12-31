@@ -1,0 +1,9 @@
+--- a/CH00/rtl/and_gate.sv
++++ b/CH00/rtl/and_gate.sv (MUTATED)
+@@ -3,5 +3,5 @@
+     input  logic b_i,
+     output logic y_o
+ );
+-    assign y_o = a_i & b_i;
++    assign y_o = a_i | b_i; // MUT-00: injected OR defect
+ endmodule

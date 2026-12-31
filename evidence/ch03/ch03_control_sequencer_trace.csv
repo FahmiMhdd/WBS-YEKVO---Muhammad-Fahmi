@@ -1,0 +1,10 @@
+scenario,cur_state,reset,start,load_done,exec_done,next_state,load_en,exec_en,done
+1_reset_to_idle,IDLE,1,0,0,0,IDLE,0,0,0
+2_start_to_load,IDLE,0,1,0,0,LOAD,1,0,0
+3_delayed_load_hold,LOAD,0,0,0,0,LOAD,1,0,0
+4_load_to_execute,LOAD,0,1,1,0,EXECUTE,0,1,0
+5_delayed_exec_hold,EXECUTE,0,1,0,0,EXECUTE,0,1,0
+6_exec_to_done,EXECUTE,0,0,0,1,DONE,0,0,1
+7_done_to_idle,DONE,0,1,0,0,IDLE,0,0,0
+8_restart_to_load,IDLE,0,1,0,0,LOAD,1,0,0
+9_reset_from_load,LOAD,1,0,0,0,IDLE,0,0,0

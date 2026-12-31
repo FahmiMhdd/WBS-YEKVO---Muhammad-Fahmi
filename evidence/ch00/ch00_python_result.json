@@ -1,0 +1,18 @@
+{
+  "chapter": "CH00",
+  "wbs": "PR-D1.00",
+  "pass_baseline": {
+    "passed": true,
+    "message": "PASS: all 4 input combinations verified"
+  },
+  "fail_mutant_or": {
+    "passed": false,
+    "message": "FAIL a=0 b=1 y=1 expected=0",
+    "detected_as_expected": true
+  },
+  "pass_repaired": {
+    "passed": true,
+    "message": "PASS: all 4 input combinations verified"
+  },
+  "overall_status": "PASS"
+}

@@ -1,0 +1,5 @@
+[MODEL_CHECK] Target: CH00/and_gate (MUT-00: a | b)
+[MODEL_ERROR] FAIL a=0 b=1 y=1 expected=0
+[VERDICT] FAIL (CAUGHT)
+[REPAIR_CHECK] Restored 'a_i & b_i' -> REPAIR_DIFF_BYTES=0
+[REGRESSION] PASS: all 4 input combinations verified

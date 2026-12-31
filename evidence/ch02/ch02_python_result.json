@@ -1,0 +1,122 @@
+{
+  "chapter": "CH02",
+  "wbs": "PR-D1.02",
+  "nb02_001": {
+    "mux_table": [
+      {
+        "sel": 0,
+        "out": 17,
+        "illegal": 0
+      },
+      {
+        "sel": 1,
+        "out": 34,
+        "illegal": 0
+      },
+      {
+        "sel": 2,
+        "out": 51,
+        "illegal": 0
+      },
+      {
+        "sel": 3,
+        "out": 68,
+        "illegal": 0
+      }
+    ],
+    "decoder_ok": true,
+    "off_by_one_first_fail": 0,
+    "alias_31_30_fails": [
+      31
+    ]
+  },
+  "nb02_002": {
+    "sop_vs_simplified_equiv": true,
+    "sop_vs_wrong_counterexample": [
+      0,
+      0,
+      1
+    ]
+  },
+  "nb02_003": {
+    "serial_cp": {
+      "total_delay_ps": 300,
+      "source": "in0",
+      "destination": "g3",
+      "path": [
+        "in0",
+        "g1",
+        "g2",
+        "g3"
+      ]
+    },
+    "balanced_cp": {
+      "total_delay_ps": 200,
+      "source": "in0",
+      "destination": "g3",
+      "path": [
+        "in0",
+        "g1",
+        "g3"
+      ]
+    }
+  },
+  "rtl02_003_priority8": {
+    "patterns_checked": 256,
+    "reversed_mutant_first_fail": {
+      "req_bin": "00000011",
+      "exp": [
+        1,
+        1
+      ],
+      "obs": [
+        0,
+        1
+      ]
+    }
+  },
+  "rtl02_004_compare32": {
+    "signed_unsigned_disagree_count": 12,
+    "sample_disagree": [
+      [
+        "0x00000000",
+        "0x80000000",
+        1,
+        0
+      ],
+      [
+        "0x00000000",
+        "0xFFFFFFFF",
+        1,
+        0
+      ],
+      [
+        "0x00000001",
+        "0x80000000",
+        1,
+        0
+      ],
+      [
+        "0x00000001",
+        "0xFFFFFFFF",
+        1,
+        0
+      ]
+    ]
+  },
+  "isa02": {
+    "distinct_opcodes": [
+      "0x33",
+      "0x03",
+      "0x23",
+      "0x13"
+    ],
+    "imm12_zext": "0x00000FFD",
+    "imm12_sext": "0xFFFFFFFD"
+  },
+  "mini_project_field_router": {
+    "rows_exported": 128,
+    "swapped_defect_detected": true
+  },
+  "overall_status": "PASS"
+}

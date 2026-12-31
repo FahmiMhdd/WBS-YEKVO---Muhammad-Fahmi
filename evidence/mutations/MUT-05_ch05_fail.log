@@ -1,0 +1,7 @@
+[MODEL_CHECK] Target: CH05/edurv32_regfile (MUT-05: writable_x0)
+[RF_ERROR] After write(we=1, waddr=0, wdata=0xDEADBEEF):
+[RF_ERROR] read_port1(0): expected=0x00000000 got=0xDEADBEEF
+[VIOLATED] HDS-RF-003, HDS-RF-004
+[VERDICT] FAIL (CAUGHT)
+[REPAIR_CHECK] Restored 'waddr_i != 5'd0' guard -> REPAIR_DIFF_BYTES=0
+[REGRESSION] PASS (1000-cycle scoreboard clean)

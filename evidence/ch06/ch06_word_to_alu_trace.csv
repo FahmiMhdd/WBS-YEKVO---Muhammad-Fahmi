@@ -1,0 +1,8 @@
+instruction,word,rs1,rs2,rd_metadata_only,alu_op,rs1_data,rs2_data,alu_result
+"ADD x7, x5, x12",0x00C283B3,5,12,7,0,7,11,0x00000012
+"SUB x7, x5, x12",0x40C283B3,5,12,7,1,7,11,0xFFFFFFFC
+"AND x7, x5, x12",0x00C2F3B3,5,12,7,2,7,11,0x00000003
+"OR  x7, x5, x12",0x00C2E3B3,5,12,7,3,7,11,0x0000000F
+"XOR x7, x5, x12",0x00C2C3B3,5,12,7,4,7,11,0x0000000C
+"SLT x7, x5, x12",0x00C2A3B3,5,12,7,8,7,11,0x00000001
+"SLTU x7, x5, x12",0x00C2B3B3,5,12,7,9,7,11,0x00000001

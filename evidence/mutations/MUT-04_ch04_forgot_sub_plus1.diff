@@ -1,0 +1,11 @@
+--- a/CH04/rtl/edurv32_alu.sv
++++ b/CH04/rtl/edurv32_alu.sv (MUTATED)
+@@ -36,7 +36,7 @@
+ 
+         subtract    = (operation_i == ALU_SUB);
+         b_effective = b_i ^ {32{subtract}};
+-        arithmetic  = {1'b0, a_i} + {1'b0, b_effective} + {32'b0, subtract};
++        arithmetic  = {1'b0, a_i} + {1'b0, b_effective}; // MUT-04: forgot +1 on SUB
+ 
+         add_overflow = ~(a_i[31] ^ b_i[31]) & (a_i[31] ^ arithmetic[31]);
+         sub_overflow =  (a_i[31] ^ b_i[31]) & (a_i[31] ^ arithmetic[31]);

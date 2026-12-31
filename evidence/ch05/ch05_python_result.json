@@ -1,0 +1,56 @@
+{
+  "chapter": "CH05",
+  "wbs": "PR-D1.05",
+  "seed": 20260501,
+  "collision_before_after": {
+    "before": [
+      "0x11111111",
+      "0x11111111"
+    ],
+    "after": [
+      "0xA5A55A5A",
+      "0xA5A55A5A"
+    ]
+  },
+  "coverage_1000_cycles": {
+    "unique_r1": 32,
+    "unique_r2": 32,
+    "unique_w": 32,
+    "we_0": 517,
+    "we_1": 483,
+    "same_read": 35,
+    "diff_read": 965,
+    "coll_r1": 17,
+    "coll_r2": 17,
+    "coll_both": 1,
+    "attempt_write_x0": 15
+  },
+  "mutants_6_of_6_detected": {
+    "writable_x0": {
+      "detected": true,
+      "signature": "x0 read after write: obs=0xDEADBEEF exp=0x00000000"
+    },
+    "port2_uses_raddr1": {
+      "detected": true,
+      "signature": "dual read (5,12): obs=(17, 17) exp=(17, 34)"
+    },
+    "ignore_we": {
+      "detected": true,
+      "signature": "we=0 write x9: obs=0x22222222 exp=0x11111111"
+    },
+    "waddr_off_by_one": {
+      "detected": true,
+      "signature": "write x5 read x5: obs=None exp=0xABCD"
+    },
+    "wrong_collision": {
+      "detected": true,
+      "signature": "collision before edge: obs=(2779077210, 2779077210) exp=(286331153, 286331153)"
+    },
+    "mask_unknown_as_zero": {
+      "detected": true,
+      "signature": "unknown we=None: clean raises TypeError, mutant silently masks"
+    }
+  },
+  "mini_project_rf_alu_slice_cases": 13,
+  "overall_status": "PASS"
+}

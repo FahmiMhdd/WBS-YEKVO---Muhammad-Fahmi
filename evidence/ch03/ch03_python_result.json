@@ -1,0 +1,67 @@
+{
+  "chapter": "CH03",
+  "wbs": "PR-D1.03",
+  "nb3_001_edge_samples": [
+    [
+      5,
+      0
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      15,
+      0
+    ]
+  ],
+  "nb3_002_reg_enable_trace": [
+    "0x00000000",
+    "0x00000000",
+    "0xCAFEBABE",
+    "0xCAFEBABE"
+  ],
+  "nb3_003_counter_widths_2_to_8": 7,
+  "nb3_004_fsm3_illegal_recovery": "IDLE",
+  "nb3_005_timing_budget_educational": {
+    "t_clk_min_ps": 2160.0,
+    "f_max_mhz_ideal": 462.96
+  },
+  "nb3_006_mtbf_double_fclk_ratio": 0.5,
+  "isa3_001_pc_trace": [
+    [
+      0,
+      "0x00000000",
+      "reset",
+      "0x00000000"
+    ],
+    [
+      1,
+      "0x00000000",
+      "normal",
+      "0x00000004"
+    ],
+    [
+      2,
+      "0x00000004",
+      "normal",
+      "0x00000008"
+    ],
+    [
+      3,
+      "0x00000008",
+      "branch",
+      "0x00000020"
+    ]
+  ],
+  "mini_project_sequencer": {
+    "scenarios_passed": 9,
+    "illegal_recovery_ok": true,
+    "mutants_detected": {
+      "missing_transition": true,
+      "reversed_output": true,
+      "wrong_edge_model": true
+    }
+  },
+  "overall_status": "PASS"
+}

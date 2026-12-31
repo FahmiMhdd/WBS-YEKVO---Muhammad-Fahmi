@@ -1,0 +1,3 @@
+STATUS: OPEN/NOT RUN
+REASON: iverilog/vvp/verilator/yosys/gtkwave not installed on local Windows host.
+ACTION: Run run_all_sv_when_toolchain_ready.sh in WSL/Ubuntu/Colab.

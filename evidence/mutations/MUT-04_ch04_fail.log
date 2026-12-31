@@ -1,0 +1,7 @@
+[MODEL_CHECK] Target: CH04/edurv32_alu (MUT-04: forgot_sub_plus1)
+[ALU_ERROR] SUB a=0x00000000 b=0x00000000: expected r=0x00000000 c=1 got r=0xFFFFFFFF c=0
+[ALU_ERROR] SUB a=0x0000000C b=0x00000002: expected r=0x0000000A c=1 got r=0x00000009 c=1
+[ALU_ERROR] SUB a=0x80000000 b=0x00000001: expected r=0x7FFFFFFF c=1 got r=0x7FFFFFFE c=1
+[VERDICT] FAIL (CAUGHT, errors=3)
+[REPAIR_CHECK] Restored '+ {32'b0, subtract}' -> REPAIR_DIFF_BYTES=0
+[REGRESSION] PASS (all 1316 vectors clean)

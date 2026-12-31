@@ -1,0 +1,194 @@
+{
+  "chapter": "CH01",
+  "wbs": "PR-D1.01",
+  "seed": 20260101,
+  "noise_margin": {
+    "NML_V": 0.4,
+    "NMH_V": 0.4
+  },
+  "nb01_001": {
+    "neg13_8bit_hex": "0xF3",
+    "neg13_8bit_bin": "11110011",
+    "wrap_u4_15_plus_1": 0,
+    "wrap_s4_7_plus_1": -8,
+    "defect_failed_patterns": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "nb01_002": {
+    "width_mismatch_rejected": true,
+    "exec_allowed_true_rows": 1
+  },
+  "rtl01_001_pass_fail_pass": {
+    "baseline": "PASS: all 4 logic-unit combinations verified",
+    "mutant_xor_as_or": "FAIL a=1 b=1 obs={'and': 1, 'or': 1, 'xor': 1, 'not_a': 0, 'nand': 0, 'nor': 0, 'xnor': 1} exp={'and': 1, 'or': 1, 'xor': 0, 'not_a': 0, 'nand': 0, 'nor': 0, 'xnor': 1}",
+    "repaired": "PASS: all 4 logic-unit combinations verified"
+  },
+  "rtl01_002_mask32": {
+    "vectors_tested": 216,
+    "clean_ok": true,
+    "mutant_first_fail": "FAIL op=2 a=0xFFFFFFFF b=0xFFFFFFFF"
+  },
+  "isa01": {
+    "words_roundtrip_ok": true,
+    "sext_111111111101": {
+      "unsigned12": 4093,
+      "signed12": -3,
+      "sext32": "0xFFFFFFFD"
+    },
+    "inspections": [
+      {
+        "hex32": "0x003100B3",
+        "bin32": "00000000001100010000000010110011",
+        "unsigned": 3211443,
+        "signed": 3211443,
+        "fields": {
+          "funct7": {
+            "range": "[31:25]",
+            "value": 0,
+            "hex": "0x0",
+            "bin": "0000000"
+          },
+          "rs2": {
+            "range": "[24:20]",
+            "value": 3,
+            "hex": "0x3",
+            "bin": "00011"
+          },
+          "rs1": {
+            "range": "[19:15]",
+            "value": 2,
+            "hex": "0x2",
+            "bin": "00010"
+          },
+          "funct3": {
+            "range": "[14:12]",
+            "value": 0,
+            "hex": "0x0",
+            "bin": "000"
+          },
+          "rd": {
+            "range": "[11:7]",
+            "value": 1,
+            "hex": "0x1",
+            "bin": "00001"
+          },
+          "opcode": {
+            "range": "[6:0]",
+            "value": 51,
+            "hex": "0x33",
+            "bin": "0110011"
+          }
+        },
+        "reconstructed_hex": "0x003100B3",
+        "roundtrip_ok": true
+      },
+      {
+        "hex32": "0xFFF28293",
+        "bin32": "11111111111100101000001010010011",
+        "unsigned": 4294083219,
+        "signed": -884077,
+        "fields": {
+          "funct7": {
+            "range": "[31:25]",
+            "value": 127,
+            "hex": "0x7F",
+            "bin": "1111111"
+          },
+          "rs2": {
+            "range": "[24:20]",
+            "value": 31,
+            "hex": "0x1F",
+            "bin": "11111"
+          },
+          "rs1": {
+            "range": "[19:15]",
+            "value": 5,
+            "hex": "0x5",
+            "bin": "00101"
+          },
+          "funct3": {
+            "range": "[14:12]",
+            "value": 0,
+            "hex": "0x0",
+            "bin": "000"
+          },
+          "rd": {
+            "range": "[11:7]",
+            "value": 5,
+            "hex": "0x5",
+            "bin": "00101"
+          },
+          "opcode": {
+            "range": "[6:0]",
+            "value": 19,
+            "hex": "0x13",
+            "bin": "0010011"
+          }
+        },
+        "reconstructed_hex": "0xFFF28293",
+        "roundtrip_ok": true
+      },
+      {
+        "hex32": "0x00000013",
+        "bin32": "00000000000000000000000000010011",
+        "unsigned": 19,
+        "signed": 19,
+        "fields": {
+          "funct7": {
+            "range": "[31:25]",
+            "value": 0,
+            "hex": "0x0",
+            "bin": "0000000"
+          },
+          "rs2": {
+            "range": "[24:20]",
+            "value": 0,
+            "hex": "0x0",
+            "bin": "00000"
+          },
+          "rs1": {
+            "range": "[19:15]",
+            "value": 0,
+            "hex": "0x0",
+            "bin": "00000"
+          },
+          "funct3": {
+            "range": "[14:12]",
+            "value": 0,
+            "hex": "0x0",
+            "bin": "000"
+          },
+          "rd": {
+            "range": "[11:7]",
+            "value": 0,
+            "hex": "0x0",
+            "bin": "00000"
+          },
+          "opcode": {
+            "range": "[6:0]",
+            "value": 19,
+            "hex": "0x13",
+            "bin": "0010011"
+          }
+        },
+        "reconstructed_hex": "0x00000013",
+        "roundtrip_ok": true
+      }
+    ]
+  },
+  "mini_project_bitfield_inspector": {
+    "vectors": 120,
+    "clean_mismatches": 0,
+    "mutant_16bit_mismatches": 117,
+    "mutant_first_fail": "idx=0 w=0x0B729601 m=0x02DD2125 obs=0x00000001 exp=0x02500001"
+  },
+  "overall_status": "PASS"
+}

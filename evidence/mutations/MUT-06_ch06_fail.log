@@ -1,0 +1,7 @@
+[MODEL_CHECK] Target: CH06/edurv32_alu_decode (MUT-06: ignore_funct7_f3_000)
+[DEC_ERROR] Word 0x40C283B3 (sub x7, x5, x12): opcode=0x33 funct3=0 funct7=0x20
+[DEC_ERROR] alu_operation_o: expected=1 (ALU_SUB) got=0 (ALU_ADD)
+[VIOLATED] HDS-DEC-011
+[VERDICT] FAIL (CAUGHT)
+[REPAIR_CHECK] Restored 'ALU_SUB' mapping -> REPAIR_DIFF_BYTES=0
+[REGRESSION] PASS (200 round-trips + 7/7 word-to-ALU clean)

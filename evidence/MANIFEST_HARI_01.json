@@ -1,0 +1,707 @@
+{
+  "participant_id": "PR-01",
+  "participant_name": "Muhammad Fahmi",
+  "scope": "Hari 01 \u2014 Bab 0 sampai Bab 6 (halaman tercetak 1\u2013222)",
+  "generated_utc": "2026-12-30T13:55:07.033615+00:00",
+  "command": "C:\\Users\\acer\\AppData\\Local\\Programs\\Python\\Python313\\python.exe run_all_python_verification.py",
+  "python_version": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]",
+  "python_overall_status": "PASS",
+  "sv_simulation_status": "OPEN/NOT RUN",
+  "chapter_statuses": {
+    "CH00": "PASS",
+    "CH01": "PASS",
+    "CH02": "PASS",
+    "CH03": "PASS",
+    "CH04": "PASS",
+    "CH05": "PASS",
+    "CH06": "PASS"
+  },
+  "artifact_count": 137,
+  "artifacts": [
+    {
+      "path": "CH00/ai_review/CH00_ai_review.md",
+      "size_bytes": 814,
+      "sha256": "13eb86c4760f8a4758ed27b441779b59e9663e085a4a5ee972ceba27a58982a5"
+    },
+    {
+      "path": "CH00/CH00_confidence_check.md",
+      "size_bytes": 1783,
+      "sha256": "915689ea0faaa4a35b0c174a633e9e2dd8a0ad48bc1492cd3af6d7e96b0acc16"
+    },
+    {
+      "path": "CH00/CH00_engineering_notebook_entry.md",
+      "size_bytes": 1329,
+      "sha256": "8ac409b7dc613ac47c005984ef07a472028e4c27baba85b8c45ced47ac4d9f62"
+    },
+    {
+      "path": "CH00/model/and_gate_model.py",
+      "size_bytes": 1595,
+      "sha256": "bcfb6e570cf4b8854437619238be8da325278a36b78347e8bf5de9db28eeec13"
+    },
+    {
+      "path": "CH00/notebooks/CH00_Engineering_Baseline.ipynb",
+      "size_bytes": 1005,
+      "sha256": "6542763118f2396ab067e0ddddef0d1240efb588074bc0a41adc68c4202c5f9d"
+    },
+    {
+      "path": "CH00/README.md",
+      "size_bytes": 7449,
+      "sha256": "b574a5ddf6affe6164352cde3a03092236cc47e118ae5930f16a05f6f2630a1b"
+    },
+    {
+      "path": "CH00/rtl/and_gate.sv",
+      "size_bytes": 124,
+      "sha256": "a3689240f7036bd7d65682dd85867c72d58ad0a04488a9aaf241cc2960920132"
+    },
+    {
+      "path": "CH00/tb/and_gate_tb.sv",
+      "size_bytes": 752,
+      "sha256": "f9dc2d3690474b7f638875712d094d02bcf7da77ac9c8d14cd667baac8e4d2fc"
+    },
+    {
+      "path": "CH01/ai_review/CH01_ai_review.md",
+      "size_bytes": 668,
+      "sha256": "d9f325486a89d8dffb6a2ed022d642bfb880b2be8ecb8decdc752849950a94d3"
+    },
+    {
+      "path": "CH01/CH01_confidence_check.md",
+      "size_bytes": 1629,
+      "sha256": "bd63d592503eeeec1f6d423f4362f911b457b3c5311df3a608ea1de71e825a85"
+    },
+    {
+      "path": "CH01/model/ch01_models.py",
+      "size_bytes": 10451,
+      "sha256": "4441511ab778332746abd5155ecb215c8b2a420071f04f4a2c784e876ac8718f"
+    },
+    {
+      "path": "CH01/notebooks/CH01_Bitfield_And_Representation.ipynb",
+      "size_bytes": 701,
+      "sha256": "bb12eb5b76372691c6328e3c84568821734017ecc5c4e0bf2a425c3a507f757b"
+    },
+    {
+      "path": "CH01/README.md",
+      "size_bytes": 6262,
+      "sha256": "ce96f4c51111aabdff01f1f663003b1830904771d849701285021cd7ba98ace5"
+    },
+    {
+      "path": "CH01/rtl/edurv32_bitfield_mask.sv",
+      "size_bytes": 304,
+      "sha256": "95692040854e9ec16e29ad593a132b1c5ee28ce6eafd2c9998026d069dda54f1"
+    },
+    {
+      "path": "CH01/rtl/edurv32_logic_unit.sv",
+      "size_bytes": 492,
+      "sha256": "3a40e5dd9ed9a3a673af8e96488521b79c9680fe89dea3051970eb7501bcd151"
+    },
+    {
+      "path": "CH01/rtl/edurv32_mask_unit_32.sv",
+      "size_bytes": 461,
+      "sha256": "2ac05d8e8d505a2d3a590b19e9a1e2aa20ff46306208c6638e0af46187c2f66e"
+    },
+    {
+      "path": "CH01/rtl/rtl01_003_width_signedness_examples.sv",
+      "size_bytes": 726,
+      "sha256": "a67d8f7531a2b6b697396d898cbb1fdcd88dc991ef9b1bfcd7eaaadae2e568e8"
+    },
+    {
+      "path": "CH01/tb/tb_edurv32_bitfield_mask.sv",
+      "size_bytes": 1092,
+      "sha256": "061905aaee974ea2acb9732a7be80f5da466deca90868d1237c7aee9f6927c8f"
+    },
+    {
+      "path": "CH01/tb/tb_edurv32_logic_unit.sv",
+      "size_bytes": 1012,
+      "sha256": "0e7cafd297ff32b68450aa2fe401d43eecff56f426a4e7b9f9b1e278c46003e8"
+    },
+    {
+      "path": "CH01/tb/tb_edurv32_mask_unit_32.sv",
+      "size_bytes": 1215,
+      "sha256": "d628f3d641216a44946d8bfa9519b4099771da69c7ce99eae37f7f1f021c913e"
+    },
+    {
+      "path": "CH02/ai_review/CH02_ai_review.md",
+      "size_bytes": 511,
+      "sha256": "44fd545576a74fcd89eedb197f1aba9988127f943fe7dc0462bb6ffc1317b8a5"
+    },
+    {
+      "path": "CH02/CH02_confidence_check.md",
+      "size_bytes": 1754,
+      "sha256": "40ecc3590d43dce90eaa28059ff499fef1cd371718803fd0d2bef8f720317486"
+    },
+    {
+      "path": "CH02/model/ch02_models.py",
+      "size_bytes": 8251,
+      "sha256": "d0c3c80bf029ebaa6422d223c312fb07b43acf8d94fe086c18cc97abbacb3d2d"
+    },
+    {
+      "path": "CH02/notebooks/CH02_Combinational_Explorer.ipynb",
+      "size_bytes": 695,
+      "sha256": "9fa0776027256a00eb1c4d1814ab422f85590bb7532aa3755d2b2f1386b816e5"
+    },
+    {
+      "path": "CH02/README.md",
+      "size_bytes": 4202,
+      "sha256": "9c63bdd5eecf3eb5e7ca5e5b7bae641bab38091933c7132f91050b27da9e2a24"
+    },
+    {
+      "path": "CH02/rtl/edurv32_compare32.sv",
+      "size_bytes": 511,
+      "sha256": "3394ad04e83eeb9f21114150acef8019d1c36a2895809a5c82b52937e8ce2193"
+    },
+    {
+      "path": "CH02/rtl/edurv32_decoder.sv",
+      "size_bytes": 377,
+      "sha256": "c0731ee2db7c34d4381d974d9b5e55ee1e0b8e58bfb4683a40419eaa75e4a1b4"
+    },
+    {
+      "path": "CH02/rtl/edurv32_instruction_field_router.sv",
+      "size_bytes": 892,
+      "sha256": "a3b0611c50788c3e679ff9051691a1a1e5efd0e680e004b4583d6c62969a53b7"
+    },
+    {
+      "path": "CH02/rtl/edurv32_mux2_32.sv",
+      "size_bytes": 195,
+      "sha256": "af4a65583314db532d8fb001a53ee660f343e47f34eda59b26f6bccfd8d2341a"
+    },
+    {
+      "path": "CH02/rtl/edurv32_mux_param.sv",
+      "size_bytes": 860,
+      "sha256": "b175af77fc7dafe1c475ac75bdc1a3c7dfa29bdcc333e65d5acfa1e3cec21206"
+    },
+    {
+      "path": "CH02/rtl/edurv32_priority_enc8.sv",
+      "size_bytes": 755,
+      "sha256": "3b12c0557bdcd740d0d47342fd1f69101c847dd4bc7abbb4fd219532e7780141"
+    },
+    {
+      "path": "CH02/tb/tb_edurv32_combinational.sv",
+      "size_bytes": 2987,
+      "sha256": "68091aa438306a88870836e46650caf4b8786575adaf65d73fe59c27619e96a1"
+    },
+    {
+      "path": "CH03/ai_review/CH03_ai_review.md",
+      "size_bytes": 542,
+      "sha256": "748c4ed80c160e14d2fbf1d22c494f6cb98853712a5f07c752307ad5bb007969"
+    },
+    {
+      "path": "CH03/CH03_confidence_check.md",
+      "size_bytes": 1796,
+      "sha256": "cfd2535de1c61e9e1da9ab4956d568e9649f0298f063377b2ab9688d073f77b2"
+    },
+    {
+      "path": "CH03/model/ch03_models.py",
+      "size_bytes": 7366,
+      "sha256": "b062757318f243bacdc7a8c138c88d39fe572c3004fd291f99554008866e6fff"
+    },
+    {
+      "path": "CH03/notebooks/CH03_Sequential_And_Sequencer.ipynb",
+      "size_bytes": 692,
+      "sha256": "4103e20ad666c7e3ebd18b9ccf012ca417af11aa8dd65bca43171fcf3e443091"
+    },
+    {
+      "path": "CH03/README.md",
+      "size_bytes": 6098,
+      "sha256": "abce9c6f9efa3e679f0270ac1e7462bf79ab1e536be68aa8b9e78b1a192c9dbf"
+    },
+    {
+      "path": "CH03/rtl/edurv32_control_sequencer.sv",
+      "size_bytes": 1393,
+      "sha256": "bad2f43873751ddc1818e3009cbf09ecf139fcce7c949ddeb67beebc351d5114"
+    },
+    {
+      "path": "CH03/rtl/edurv32_counter.sv",
+      "size_bytes": 448,
+      "sha256": "c90fb7bc2a9003ffaea585cd17119363ca1453a7799c3c6531a24abc80809f09"
+    },
+    {
+      "path": "CH03/rtl/edurv32_dff.sv",
+      "size_bytes": 221,
+      "sha256": "7ffe05cd036ca2e098fa2a9a82b485353a84dd58dedad4fc8c806bfe9a10e282"
+    },
+    {
+      "path": "CH03/rtl/edurv32_fsm3.sv",
+      "size_bytes": 1087,
+      "sha256": "c3fcb69e2174b1e2494ef53101286afb4d74a3508c349329cb17e636c6e51b75"
+    },
+    {
+      "path": "CH03/rtl/edurv32_reg_param.sv",
+      "size_bytes": 476,
+      "sha256": "4cd5c514663e262736ddb63119a5d4668d9fe0e5e72da75aff272ac2366e2242"
+    },
+    {
+      "path": "CH03/rtl/edurv32_sync2.sv",
+      "size_bytes": 456,
+      "sha256": "b44272f20b6026f504500bdca2c5f43b2deb3803894fc9c6c1fb6458c379aa17"
+    },
+    {
+      "path": "CH03/rtl/edurv32_updown_counter.sv",
+      "size_bytes": 647,
+      "sha256": "63a0386ffdf3ef5107daa7e79c95a54edaff8f782e2a201d88fd404aa1dce808"
+    },
+    {
+      "path": "CH03/tb/tb_edurv32_sequential.sv",
+      "size_bytes": 3104,
+      "sha256": "76c81b5e6136aab8213335252874de82d89523186d406577dbf6c859a89b9f19"
+    },
+    {
+      "path": "CH04/ai_review/CH04_ai_review.md",
+      "size_bytes": 592,
+      "sha256": "315fbf271508d89634d8db052d4b2726eb42192468ae5d497bde3b934320b8ee"
+    },
+    {
+      "path": "CH04/CH04_confidence_check.md",
+      "size_bytes": 1660,
+      "sha256": "4e1876596dc63e7d06b1cb90430525322437467203dbaa7d96e0e430b5c8c1c0"
+    },
+    {
+      "path": "CH04/model/alu_model.py",
+      "size_bytes": 9264,
+      "sha256": "ceb1a39e667393e3ee6e8012b8b9cfadf3a3bb4d937921e40179e863be85c760"
+    },
+    {
+      "path": "CH04/notebooks/CH04_ALU_Release_Candidate.ipynb",
+      "size_bytes": 674,
+      "sha256": "e9ad9020371d63d40e98d7b76272465acc55a260096454fb0e5f007db855ee36"
+    },
+    {
+      "path": "CH04/README.md",
+      "size_bytes": 3655,
+      "sha256": "9a6aa0742d06b92d012dfa9fc1d43dfef500123c78e2b8eafadaf4dd1de5bae2"
+    },
+    {
+      "path": "CH04/rtl/edurv32_addsub32.sv",
+      "size_bytes": 645,
+      "sha256": "beeceeef9f19cc2c7520785bd556b64b600703c5dee806952e51a5b754bbf789"
+    },
+    {
+      "path": "CH04/rtl/edurv32_alu.sv",
+      "size_bytes": 2384,
+      "sha256": "89c8650f2f855a4c45af8c417eb6a98afdc059dfc0dcfa93ceed6794a676c9af"
+    },
+    {
+      "path": "CH04/rtl/edurv32_full_adder.sv",
+      "size_bytes": 304,
+      "sha256": "6cfe635f4f58f018a762b78cd334509cd9666a2f8f0bf8dbe3327d52295a7ae4"
+    },
+    {
+      "path": "CH04/rtl/edurv32_ripple_adder.sv",
+      "size_bytes": 749,
+      "sha256": "92f27528ec8b731827e97fd52e18c4f5214145f457be1b05826a6e76453185c6"
+    },
+    {
+      "path": "CH04/rtl/edurv32_shift_compare32.sv",
+      "size_bytes": 539,
+      "sha256": "77aae4447978c279d37170d12b16d92b3edb7690e39566349618b7c67d9a5bd5"
+    },
+    {
+      "path": "CH04/tb/tb_edurv32_alu.sv",
+      "size_bytes": 2504,
+      "sha256": "97daf911f4a8c6b4b9933b0a3fa134c3b51c05848bf3e9a7b8312f025651ac9c"
+    },
+    {
+      "path": "CH05/ai_review/CH05_ai_review.md",
+      "size_bytes": 454,
+      "sha256": "0ec51133059fa83bafaacb7d3eac809ee2fb78ede356c6585a3483c5f3cd3ac1"
+    },
+    {
+      "path": "CH05/CH05_confidence_check.md",
+      "size_bytes": 1556,
+      "sha256": "2ecb39c9624c45c617531fc5d02b4aa18ab703f3cbbecc455a90054f49645eb0"
+    },
+    {
+      "path": "CH05/model/regfile_model.py",
+      "size_bytes": 10547,
+      "sha256": "2633e092b65c8930697fcd54314b3f8bf60bc911cf12df4044f9b8e97484a63b"
+    },
+    {
+      "path": "CH05/notebooks/CH05_Register_File_And_ALU_Slice.ipynb",
+      "size_bytes": 685,
+      "sha256": "2f3503342956a380093e0af6996bafda4aa42979f7081d851aca5370e831b87c"
+    },
+    {
+      "path": "CH05/README.md",
+      "size_bytes": 3897,
+      "sha256": "da3bcacea79334911275500f6c936f176a698cf648b66546abd262c0f7440e64"
+    },
+    {
+      "path": "CH05/rtl/edurv32_regfile.sv",
+      "size_bytes": 856,
+      "sha256": "3045d37f0322a0c1453ccb2d7f3a78699715a0bcb1d5c174aa05007d9800fb71"
+    },
+    {
+      "path": "CH05/rtl/edurv32_regfile_1w1r.sv",
+      "size_bytes": 532,
+      "sha256": "953ac5338691740f61b6eda9afd1b8a5e6c149cef0a689f32b2b51b70bb4c767"
+    },
+    {
+      "path": "CH05/rtl/edurv32_regfile_2r.sv",
+      "size_bytes": 641,
+      "sha256": "da37b6d33829d5e7668502480f4e9b4a421998eca346bf4c24c81401141a4c2e"
+    },
+    {
+      "path": "CH05/rtl/edurv32_regfile_sva.sv",
+      "size_bytes": 826,
+      "sha256": "58fa3be3345893b7820a7294d3c677aeb84c85eff6d6480d10c7c63ecb2814ba"
+    },
+    {
+      "path": "CH05/rtl/edurv32_regfile_x0_guard.sv",
+      "size_bytes": 464,
+      "sha256": "784a20ac33befadb942c2f55bac71301c359541005eb56df4842f7d5bdc6d47a"
+    },
+    {
+      "path": "CH05/rtl/edurv32_rf_alu_slice.sv",
+      "size_bytes": 1256,
+      "sha256": "9ff30bece1ddaf0364695616d67be690b43e305df18b7c261e76dbabbef2dde4"
+    },
+    {
+      "path": "CH05/tb/tb_edurv32_regfile.sv",
+      "size_bytes": 2858,
+      "sha256": "5f9cc20cff2c1cef0f39985a949b40e1857c26e8f51e249e9d421d6ceef8fad4"
+    },
+    {
+      "path": "CH05/tb/tb_edurv32_rf_alu_slice.sv",
+      "size_bytes": 1677,
+      "sha256": "1d5073223e8cab2d29e4b359638b2bff8fb3c5748849387c195001361f712b7a"
+    },
+    {
+      "path": "CH06/ai_review/CH06_ai_review.md",
+      "size_bytes": 508,
+      "sha256": "e5c4bbf5819630d8d01bd7d2641899a696551a51cbb55988d89c2516fdc1805e"
+    },
+    {
+      "path": "CH06/CH06_confidence_check.md",
+      "size_bytes": 1558,
+      "sha256": "8aa76ecd942b9fa6399010b96b76d97ef1cf4da53a6eb1d9c53a8fba07b1d924"
+    },
+    {
+      "path": "CH06/model/decode_model.py",
+      "size_bytes": 13522,
+      "sha256": "85512b27b9dd8f3f5582abf1ea9a1f3aaf0708ea33c2384b9d5e7b4cc851ef3a"
+    },
+    {
+      "path": "CH06/notebooks/CH06_Instruction_Decode_To_ALU.ipynb",
+      "size_bytes": 695,
+      "sha256": "97efe30d41a9e2674ce08c0103a49dae1d0f8f091e0c003fbe4318da29103a60"
+    },
+    {
+      "path": "CH06/README.md",
+      "size_bytes": 4855,
+      "sha256": "930a054406923642f6b1eeb07a42c889409bdb3da5ae6edf224bac538dc1f3db"
+    },
+    {
+      "path": "CH06/rtl/edurv32_alu_decode.sv",
+      "size_bytes": 3443,
+      "sha256": "719f2140da59d83b2c5dedf9d81fe551e87a22ba1c45525c31f192c2f1e031bb"
+    },
+    {
+      "path": "CH06/rtl/edurv32_decode_rf_alu_slice.sv",
+      "size_bytes": 2121,
+      "sha256": "165e0a61d8f5d39af7840a298351139f048b15fb3ca2281f83980d66e0e7ed7f"
+    },
+    {
+      "path": "CH06/rtl/edurv32_imm_gen.sv",
+      "size_bytes": 1220,
+      "sha256": "d620869c8d6f0ce76bf34221d120b498ec2441f4e48ff2acf5ee83c7ac5bcac4"
+    },
+    {
+      "path": "CH06/rtl/edurv32_instruction_fields.sv",
+      "size_bytes": 609,
+      "sha256": "d6579084eddbd60cf6bb3b62564953d46ee4a8af0b490d981ef27baffc57cfea"
+    },
+    {
+      "path": "CH06/tb/tb_edurv32_decode.sv",
+      "size_bytes": 2150,
+      "sha256": "fc9511bf1a622eb12ea939d3c6c995a77ec959b798b9174b6ed69a9c03c4fad2"
+    },
+    {
+      "path": "CH06/tb/tb_edurv32_decode_rf_alu_slice.sv",
+      "size_bytes": 1565,
+      "sha256": "faebf689471c8303e1b8ab6a98953185f33f779ccb2af34086a16fd0617dcb04"
+    },
+    {
+      "path": "evidence/ch00/ch00_python_result.json",
+      "size_bytes": 424,
+      "sha256": "d4943ec9fbba41dc1bc38e3eadd84d5b7b3e87ae16298e5beb2d815f2aec049e"
+    },
+    {
+      "path": "evidence/ch00/ch00_sv_simulation_status.txt",
+      "size_bytes": 174,
+      "sha256": "77f23cd3810e588e2269b20933832b9e76013b5b288ca0b07b8a490fd0567187"
+    },
+    {
+      "path": "evidence/ch01/ch01_bitfield_120_vectors.csv",
+      "size_bytes": 6311,
+      "sha256": "644decb1d7ea25301807db28db7ff32fc9d477939fffa6edaddcb5d774b23be1"
+    },
+    {
+      "path": "evidence/ch01/ch01_nb01_001_4bit_sweep.csv",
+      "size_bytes": 205,
+      "sha256": "ea9d0a02787fcad5ac901c7ae2f708758e349d971556a9bd49330573c851f414"
+    },
+    {
+      "path": "evidence/ch01/ch01_python_result.json",
+      "size_bytes": 4937,
+      "sha256": "9ece32ef92ac6a65689afc0956557c82b5a17c95c00bbecebd58f46e607b81a8"
+    },
+    {
+      "path": "evidence/ch01/ch01_sv_simulation_status.txt",
+      "size_bytes": 174,
+      "sha256": "77f23cd3810e588e2269b20933832b9e76013b5b288ca0b07b8a490fd0567187"
+    },
+    {
+      "path": "evidence/ch02/ch02_field_router_vectors.csv",
+      "size_bytes": 3452,
+      "sha256": "ce67ad347e476c23ec96717e80260f97f99bab2da78ba86c6f01efe406ce4f6c"
+    },
+    {
+      "path": "evidence/ch02/ch02_python_result.json",
+      "size_bytes": 2066,
+      "sha256": "b3591288574024af1ad7c0e4e3d8cc03f7056629fc2be8436b2960bec72246d6"
+    },
+    {
+      "path": "evidence/ch02/ch02_sv_simulation_status.txt",
+      "size_bytes": 174,
+      "sha256": "77f23cd3810e588e2269b20933832b9e76013b5b288ca0b07b8a490fd0567187"
+    },
+    {
+      "path": "evidence/ch03/ch03_control_sequencer_trace.csv",
+      "size_bytes": 477,
+      "sha256": "e0ec4e41067a297f6cedff5cf0fbd10242dcfe8f3924f6868b8ec5d5393d07a0"
+    },
+    {
+      "path": "evidence/ch03/ch03_python_result.json",
+      "size_bytes": 1157,
+      "sha256": "8ffeccc4b57d62ac20312e06a33ecb4e7ea5c666e26b6bc161b0d9a9e88589a5"
+    },
+    {
+      "path": "evidence/ch03/ch03_sv_simulation_status.txt",
+      "size_bytes": 174,
+      "sha256": "77f23cd3810e588e2269b20933832b9e76013b5b288ca0b07b8a490fd0567187"
+    },
+    {
+      "path": "evidence/ch04/ch04_alu_directed_vectors.csv",
+      "size_bytes": 5572,
+      "sha256": "a8f6a9195e3e40d5c843411bde25dac737a3058390b8a2855ee12b018ac3dba7"
+    },
+    {
+      "path": "evidence/ch04/ch04_python_result.json",
+      "size_bytes": 4434,
+      "sha256": "880817460619bc3489a44461fe9a65f74d7b002b5ca03c914696c2f60a3d033a"
+    },
+    {
+      "path": "evidence/ch04/ch04_sv_simulation_status.txt",
+      "size_bytes": 174,
+      "sha256": "77f23cd3810e588e2269b20933832b9e76013b5b288ca0b07b8a490fd0567187"
+    },
+    {
+      "path": "evidence/ch05/ch05_python_result.json",
+      "size_bytes": 1419,
+      "sha256": "3aa8e1c058057bf5c77d873780f6c1d3c9eec68b380c4748d3df60000f354c1e"
+    },
+    {
+      "path": "evidence/ch05/ch05_rf_alu_slice_trace.csv",
+      "size_bytes": 776,
+      "sha256": "19e73e56262dda659a137171f495eb6c0aa5a9cdc5904c8404d067604ad610a6"
+    },
+    {
+      "path": "evidence/ch05/ch05_sv_simulation_status.txt",
+      "size_bytes": 174,
+      "sha256": "77f23cd3810e588e2269b20933832b9e76013b5b288ca0b07b8a490fd0567187"
+    },
+    {
+      "path": "evidence/ch06/ch06_fields_and_immediates.csv",
+      "size_bytes": 515,
+      "sha256": "a6debcc60cb0ac64937af145a2f89b62919825601609cfd5c29cc2743235d0bd"
+    },
+    {
+      "path": "evidence/ch06/ch06_python_result.json",
+      "size_bytes": 1622,
+      "sha256": "62a49981e11156de5ec216c3dd3024af77a491fde7dafb08d24271b8e7cbef90"
+    },
+    {
+      "path": "evidence/ch06/ch06_sv_simulation_status.txt",
+      "size_bytes": 174,
+      "sha256": "77f23cd3810e588e2269b20933832b9e76013b5b288ca0b07b8a490fd0567187"
+    },
+    {
+      "path": "evidence/ch06/ch06_word_to_alu_trace.csv",
+      "size_bytes": 465,
+      "sha256": "0ec05ae75a8fb5349fcf64bcb274035b1df671755f75884ad12214a4ca035a9f"
+    },
+    {
+      "path": "evidence/figures/fig1_edurv32_hierarchy.png",
+      "size_bytes": 81485,
+      "sha256": "2c1c6c7c1b73a703b4b374153b49ed2cd1715869bdb54427da45383655c9c08f"
+    },
+    {
+      "path": "evidence/figures/fig2_ch03_fsm_sequencer.png",
+      "size_bytes": 45432,
+      "sha256": "24329cf86986f07ae9cfd3a52066d9c7ade69800638fbd36f440a58f5ae18566"
+    },
+    {
+      "path": "evidence/figures/fig3_ch06_word_to_alu.png",
+      "size_bytes": 60694,
+      "sha256": "0b5a2bd021b7983c6bc08e97ff5f73e37df10b0ee89adce991a8d7a132f02f7e"
+    },
+    {
+      "path": "evidence/figures/fig4_digital_timing_traces.png",
+      "size_bytes": 44406,
+      "sha256": "44b0ad3259129ac2fb59aaa30c71adb4aa3c67d8963722d5b3e52aadbb4aa546"
+    },
+    {
+      "path": "evidence/mutations/MUT-00_ch00_and_to_or.diff",
+      "size_bytes": 237,
+      "sha256": "921b84f7d9a20f17dffef8ecbdec14d73eef667b197bccd2bd5121de100b3808"
+    },
+    {
+      "path": "evidence/mutations/MUT-00_ch00_fail.log",
+      "size_bytes": 235,
+      "sha256": "029e1007035680f88217c9577f8969e80adaaa8ec3abf0e1b9ed585c565c831c"
+    },
+    {
+      "path": "evidence/mutations/MUT-04_ch04_fail.log",
+      "size_bytes": 489,
+      "sha256": "5f69a1676ff86038274ccdb37d597cefa818070a3f99fc3f442c4494be242ad6"
+    },
+    {
+      "path": "evidence/mutations/MUT-04_ch04_forgot_sub_plus1.diff",
+      "size_bytes": 511,
+      "sha256": "39d10baa5a29b26cd2793441a4906d6f77bbbdf2a8e328cad036ca3594afecec"
+    },
+    {
+      "path": "evidence/mutations/MUT-05_ch05_fail.log",
+      "size_bytes": 367,
+      "sha256": "9fa223c31a38acd9640e0786a95b1ddecd3c1495fd5621d9a8a0aab2ded6c72f"
+    },
+    {
+      "path": "evidence/mutations/MUT-05_ch05_writable_x0.diff",
+      "size_bytes": 356,
+      "sha256": "d2c70a36bc728f36ac7bf90128c8eb97a48e49ac27a301d295cc83f908f11d21"
+    },
+    {
+      "path": "evidence/mutations/MUT-06_ch06_fail.log",
+      "size_bytes": 402,
+      "sha256": "61fda8dd3ff17478606f6cc7ab689e2d797ab34f800d9e61188b6a1cecd26a0e"
+    },
+    {
+      "path": "evidence/mutations/MUT-06_ch06_ignore_funct7_sub.diff",
+      "size_bytes": 787,
+      "sha256": "e56177b06702b7492c488e13738623011cedc041fe4033e079330ce841243b61"
+    },
+    {
+      "path": "evidence/mutations/repair_diff_bytes.txt",
+      "size_bytes": 650,
+      "sha256": "606930429f1d14b15004b4be91aedead6023c5df0df441f4f055d1545915694c"
+    },
+    {
+      "path": "evidence/tool_versions.txt",
+      "size_bytes": 657,
+      "sha256": "e8d0d8388852bb8a0eac28a7918db4297995cab2e0cc282803938a6f732648cd"
+    },
+    {
+      "path": "final/DEMONSTRATION_NOTES.md",
+      "size_bytes": 1779,
+      "sha256": "4dbec1295830a036650951cc80a665885b12390c779b2309c82014ff6d207c0f"
+    },
+    {
+      "path": "final/EVIDENCE_RECORDS_HARI_01.md",
+      "size_bytes": 10138,
+      "sha256": "5a7c7739244f4a625a28e0996f3ef2dc64d92981646e7edbf56219602eac846c"
+    },
+    {
+      "path": "final/GATE_HARI_01_SUMMARY.md",
+      "size_bytes": 2109,
+      "sha256": "ca57e3d96f4d819dd818efca8218b3b59856faa6cdbe3ce895940adca127ede8"
+    },
+    {
+      "path": "final/OPEN_NOT_RUN_LEDGER.md",
+      "size_bytes": 1944,
+      "sha256": "cfecc363792f95bf1abce3f18dd133e4f77882d0f581bb794710f6bddf0c3d44"
+    },
+    {
+      "path": "final/RELEASE_EVIDENCE_CH00_CH06.md",
+      "size_bytes": 641,
+      "sha256": "2770e2174372f918fe6af3822bd2f6e571bbcbf403b88655d86c4aea791c6340"
+    },
+    {
+      "path": "generate_diagrams.ps1",
+      "size_bytes": 20239,
+      "sha256": "30b8d6aace1348c9db388cbe01f77cd98e2a8dad30c6d1a0188ae6616050b122"
+    },
+    {
+      "path": "generate_laporan_word_hari_01.py",
+      "size_bytes": 54429,
+      "sha256": "470863a2da9b716b6aaea0d9faa671c8375c7a80342971ebb4cda163807eb4ed"
+    },
+    {
+      "path": "generate_mutations_and_logs.py",
+      "size_bytes": 6602,
+      "sha256": "85a30260d08c539213c7e0cd507abc4a3412fda2c3d5db9df78f6e13c410337e"
+    },
+    {
+      "path": "LAPORAN_HARI_01_PR-01_MUHAMMAD_FAHMI.docx",
+      "size_bytes": 276757,
+      "sha256": "aae7cbb21224f7cd777e8b780d43c8efa0cf863bcfb8922182c31befc543d134"
+    },
+    {
+      "path": "LAPORAN_HARI_01_PR-01_MUHAMMAD_FAHMI.md",
+      "size_bytes": 11087,
+      "sha256": "c9a7a306dab2623b13f206aaf6debb395749a02b31ecc9c4887a54e30ead3435"
+    },
+    {
+      "path": "LAPORAN_HARI_01_PR-01_MUHAMMAD_FAHMI_v2_clean.docx",
+      "size_bytes": 277331,
+      "sha256": "3370e8d5eedeae4c4a5b6c7064dcf5bf3b49aaccf88da7522d1bda341b441588"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 3207,
+      "sha256": "05eec9061116dd53e31639d2a5026493eafce91da6e3bfb212dde701240e7a4c"
+    },
+    {
+      "path": "requirements/ADR_LOG.md",
+      "size_bytes": 5569,
+      "sha256": "3f28975a98848e8ff239a9b13a3e486529a3a5bdc4627da79e54beea529689e6"
+    },
+    {
+      "path": "requirements/CHANGE_CONTROL.md",
+      "size_bytes": 1238,
+      "sha256": "3135ebfb6115a0db31ef7e4c9c2c15f9d524458ee77cb752da551dad7bcf1208"
+    },
+    {
+      "path": "requirements/HDS_CH00_CH06.md",
+      "size_bytes": 3758,
+      "sha256": "e7c3ccddffbbd74d1c8a22cc8c0a208266289ed75fd7a64faa57a34bac017d99"
+    },
+    {
+      "path": "requirements/INTERFACE_CONTRACTS.md",
+      "size_bytes": 5793,
+      "sha256": "4f155c0bb7f7b070fe6156d58b9b986324393b1a50ed810f692b55b913e06739"
+    },
+    {
+      "path": "requirements/PROGRESS_BASELINE.md",
+      "size_bytes": 1929,
+      "sha256": "fc5b1316ac31bfc644d8bdc8c6d90f721fd9aab9df9844e52fee7912812308f0"
+    },
+    {
+      "path": "requirements/RTM_CH00_CH06.md",
+      "size_bytes": 2163,
+      "sha256": "33cd01b63e218b850e1eb05c1d13ff4ef9fea7dddc19bf1edfd9e8f8e03dab99"
+    },
+    {
+      "path": "run_all_python_verification.py",
+      "size_bytes": 6068,
+      "sha256": "a8e7b8ba5a9be87a424591024cdd80267b2965799d8237ba7a4dcb3068f2ac24"
+    },
+    {
+      "path": "run_all_sv_when_toolchain_ready.sh",
+      "size_bytes": 3809,
+      "sha256": "2e42b8841860be3992081f9af3c8b2bfddbe594b5d1e53be1f3169aa89b38fbe"
+    },
+    {
+      "path": "~$PORAN_HARI_01_PR-01_MUHAMMAD_FAHMI_v2_clean.docx",
+      "size_bytes": 162,
+      "sha256": "2c0cf24b69d266b8e5d97627ba82de24238380a7786127755d3f96e2b29e9a5c"
+    }
+  ]
+}

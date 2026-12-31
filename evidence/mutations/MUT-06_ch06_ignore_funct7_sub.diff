@@ -1,0 +1,11 @@
+--- a/CH06/rtl/edurv32_alu_decode.sv
++++ b/CH06/rtl/edurv32_alu_decode.sv (MUTATED)
+@@ -33,7 +33,7 @@
+         if (opcode_i == OPCODE_OP) begin
+             unique case ({funct7_i, funct3_i})
+                 {7'b0000000, 3'b000}: begin valid_o = 1'b1; alu_operation_o = ALU_ADD;  end
+-                {7'b0100000, 3'b000}: begin valid_o = 1'b1; alu_operation_o = ALU_SUB;  end
++                {7'b0100000, 3'b000}: begin valid_o = 1'b1; alu_operation_o = ALU_ADD;  end // MUT-06: SUB->ADD alias
+                 {7'b0000000, 3'b111}: begin valid_o = 1'b1; alu_operation_o = ALU_AND;  end
+                 {7'b0000000, 3'b110}: begin valid_o = 1'b1; alu_operation_o = ALU_OR;   end
+                 {7'b0000000, 3'b100}: begin valid_o = 1'b1; alu_operation_o = ALU_XOR;  end
