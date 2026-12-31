@@ -1,0 +1,24 @@
+# Engineering Confidence Check — Bab 2 (22 Item)
+
+- [x] Output kombinasional hanya bergantung pada input saat ini.
+- [x] Persamaan MUX 2:1 diturunkan dari kebutuhan seleksi (`y = (~s & d0) | (s & d1)`).
+- [x] Kebijakan encoding selector tak terpakai ditetapkan (`ADR-CH02-001`: safe zero + `illegal_sel_o`).
+- [x] Decoder one-hot dengan enable dirancang dan diverifikasi.
+- [x] Membedakan decoder (kode -> enable one-hot) dari demultiplexer (data -> satu jalur).
+- [x] Membedakan encoder biasa dari priority encoder.
+- [x] Urutan prioritas eksplisit (MSB bit 7 tertinggi) dan teruji pada seluruh 256 pola.
+- [x] Perbandingan signed dan unsigned dipisahkan secara eksplisit.
+- [x] Persamaan Boolean diturunkan dari tabel kebenaran (SOP).
+- [x] Penyederhanaan dibuktikan ekuivalen secara exhaustive (NB02-002).
+- [x] Memilih antara `assign`, `?:`, dan `always_comb` demi kejelasan.
+- [x] Mampu mengenali incomplete assignment penyebab unintended latch.
+- [x] Mampu mengenali combinational cycle pada graf dependensi.
+- [x] Memahami mengapa persamaan ekuivalen dapat memiliki logic depth berbeda (serial 3 level vs balanced 2 level).
+- [x] Memahami kapan glitch kombinasional berbahaya (clock/async reset/high-fanout).
+- [~] Tes exhaustive decoder & priority encoder ditulis (Python **PASS**; SV `OPEN/NOT RUN`).
+- [x] Mampu menyatakan invarian one-hot, priority, dan comparator (`eq => !lt && !gt`).
+- [x] PASS–FAIL–PASS terdemonstrasi untuk defect Bab 2 (alias 31->30, off-by-one, reversed priority, swapped field).
+- [x] Cross-check model Python independen telah disiapkan.
+- [x] Mampu merutekan field RISC-V tanpa mengeksekusi instruksi.
+- [x] Memahami isi minimum HDS blok kombinasional.
+- [x] Mampu mereview saran AI terhadap kontrak eksplisit.

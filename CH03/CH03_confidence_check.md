@@ -1,0 +1,26 @@
+# Engineering Confidence Check — Bab 3 (24 Item)
+
+- [x] Dapat menjelaskan mengapa prosesor membutuhkan state persisten.
+- [x] Dapat memprediksi output FF dari waveform clock & data.
+- [x] Dapat membedakan latch (level-sensitive) vs flip-flop (edge-triggered).
+- [x] Dapat menjelaskan alasan nonblocking `<=` untuk state paralel.
+- [x] Dapat mengimplementasikan register berparameter dengan enable.
+- [x] Dapat menjustifikasi elemen state mana yang wajib reset.
+- [x] Dapat membedakan synchronous reset vs async assertion + synchronized release.
+- [x] Dapat mengimplementasikan dan memverifikasi wraparound counter (lebar 2–8).
+- [x] Dapat menggambar FSM dan menulis complete next-state logic.
+- [x] Dapat membedakan kontrak Moore vs Mealy.
+- [x] Dapat menjelaskan setup, hold, clock-to-Q, skew, dan uncertainty.
+- [x] Dapat mengidentifikasi risiko setup (long path) dan hold (short path).
+- [x] Dapat menjelaskan metastabilitas tanpa mengklaim simulasi RTL mereproduksinya.
+- [x] Dapat memilih pola CDC sesuai kontrak sinyal.
+- [x] Dapat menjelaskan mengapa sinkronisasi bit-per-bit pada bus multi-bit tidak aman.
+- [x] Dapat menjelaskan mengapa reset release memicu isu RDC.
+- [~] Temporal assertions ditulis di SV (Python temporal checks **PASS**; SV sim `OPEN/NOT RUN`).
+- [x] Dapat menginjeksi dan mendeteksi defect sekuensial.
+- [x] Dapat merunut state konseptual PC dan register lintas siklus (`ISA3-001`, `ISA3-002`).
+- [x] Control Sequencer `IDLE-LOAD-EXECUTE-DONE` selesai & teruji 10 skenario.
+- [x] Memahami field minimum HDS blok sekuensial.
+- [x] Dapat mereview RTL sekuensial AI terhadap kontrak timing & state.
+- [x] Dapat menyatakan apa yang dijamin dan tidak dijamin oleh two-flop synchronizer.
+- [x] Dapat membedakan aritmatika timing edukasi (`2160 ps`) dari STA sign-off.
