@@ -1,0 +1,24 @@
+# Engineering Confidence Check — Bab 6 (22 Item)
+
+- [x] Memahami alasan register specifiers tetap di posisi stabil.
+- [x] Dapat mengekstrak `opcode, rd, funct3, rs1, rs2, funct7` dari word 32-bit.
+- [x] Memahami 6 format dasar RV32I (R/I/S/B/U/J).
+- [x] Dapat merekonstruksi immediate I, S, B, U, dan J secara eksak.
+- [x] Memahami peran `inst[31]` sebagai sumber sign extension.
+- [x] Memahami mengapa bit `[0]` immediate B dan J selalu 0.
+- [x] Membedakan field extraction dari penggunaan semantik field (mis. S-type tak punya `rd`).
+- [x] Membedakan legalitas arithmetic-decode dari legalitas instruksi global.
+- [x] Memetakan seluruh 10 operasi OP legal ke kode ALU frozen Bab 4.
+- [x] Memetakan subset OP-IMM legal tanpa menciptakan `SUBI` fiktif.
+- [x] Memahami peran `funct7` memisahkan ADD/SUB dan SRL/SRA.
+- [x] Implementasi RTL `edurv32_instruction_fields.sv` selesai.
+- [x] Implementasi RTL `edurv32_imm_gen.sv` selesai.
+- [x] Implementasi RTL `edurv32_alu_decode.sv` menjaga kode ALU Bab 4.
+- [x] Independent Python oracle selesai (`decode_model.py`).
+- [x] Randomized semantic round-trip 200 instruksi R-type lulus.
+- [x] Alignment & sign-extension invariants diuji.
+- [x] Seluruh 9 mutan wajib Bab 6 terdeteksi (PASS–FAIL–PASS).
+- [x] Anchor `0x00C283B3` dirunut end-to-end: `x5(7) + x12(11) -> 18`.
+- [x] Memahami bahwa `rd` baru metadata (belum ada writeback otomatis).
+- [x] Memahami bahwa `OP-IMM` baru metadata (belum ada operand MUX di datapath).
+- [x] Dapat mereview RTL decoder AI terhadap tabel format normatif & frozen ALU map.

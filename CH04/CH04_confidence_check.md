@@ -1,0 +1,25 @@
+# Engineering Confidence Check — Bab 4 (23 Item)
+
+- [x] Dapat menurunkan persamaan half adder dan full adder.
+- [x] Dapat menjelaskan propagasi carry pada word adder.
+- [x] Dapat mengimplementasikan pengurangan memakai satu adder bersama (`a + ~b + 1`).
+- [x] Dapat menjelaskan makna carry/borrow pada SUB (`carry=1` -> no borrow).
+- [x] Dapat membedakan unsigned carry dari signed overflow.
+- [x] Dapat memprediksi wraparound fixed-width.
+- [x] Dapat menurunkan kondisi overflow ADD dan SUB.
+- [x] Dapat mengimplementasikan flag `zero` dan `negative` dari hasil terpilih.
+- [x] Dapat mengimplementasikan perbandingan signed (`SLT`) dan unsigned (`SLTU`) eksplisit.
+- [x] Dapat menjelaskan perilaku fill SLL, SRL, dan SRA.
+- [x] Dapat menerapkan aturan shift amount RV32 `b[4:0]`.
+- [x] Dapat menyebutkan peta 10 kode operasi ALU lengkap (`0..9` + `A..F` illegal).
+- [x] Dapat menjelaskan mengapa kode ilegal wajib safe-zero + `illegal_o`, bukan fallback ke ADD.
+- [x] Implementasi `edurv32_alu.sv` mengikuti kontrak frozen.
+- [x] Reference model Python independen (`alu_model.py`) selesai & lulus.
+- [~] Self-checking testbench SV ditulis (Python **PASS**; simulasi SV `OPEN/NOT RUN`).
+- [x] Vektor pemisah carry vs overflow diuji.
+- [x] Seluruh 8 mutan wajib Bab 4 terdeteksi (PASS–FAIL–PASS).
+- [x] Baseline inferred adder & revisit condition tercatat (`ADR-CH04-001`).
+- [x] Memetakan intensi RV32I ke ALU tanpa mengklaim decoder sudah ada.
+- [x] HDS ALU lengkap tercatat (`../requirements/HDS_CH00_CH06.md`).
+- [x] Memahami bahwa bukti fungsional Bab 4 belum mencakup sintesis/STA.
+- [x] Dapat mereview RTL ALU buatan AI terhadap oracle independen.

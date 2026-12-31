@@ -1,0 +1,24 @@
+# Engineering Confidence Check — Bab 5 (22 Item)
+
+- [x] Memahami alasan RV32I memiliki 32 register arsitektural.
+- [x] Dapat menurunkan lebar alamat 5-bit ($2^5 = 32$).
+- [x] Dapat menjustifikasi 2 port baca + 1 port tulis untuk baseline ini.
+- [x] Memahami `x0` sebagai invarian arsitektural, bukan trik inisialisasi.
+- [x] Membedakan kebenaran normatif ISA dari keputusan port/reset/collision EduRV-32.
+- [x] Dapat menyatakan antarmuka Bab 5 lengkap.
+- [x] Memahami alasan `x1..x31` tidak di-reset (`ADR-RF-001`).
+- [x] Dapat memprediksi collision same-address (OLD sebelum edge, NEW sesudah edge).
+- [x] HDS-RF-001..012 terlacak ke bukti (`RTM_CH00_CH06.md`).
+- [x] Reference model Python independen selesai & menjaga `None` untuk uninitialized regs.
+- [x] RTL `edurv32_regfile.sv` sesuai kontrak frozen.
+- [~] Self-checking tests SV ditulis (Python **PASS**; SV `OPEN/NOT RUN`).
+- [x] Seeded random scoreboard 1000 siklus lulus.
+- [x] Assertion `x0` dan known-control ditulis (`edurv32_regfile_sva.sv`).
+- [x] Functional coverage targets terukur tanpa menganggapnya bukti kebenaran mutlak.
+- [x] Seluruh 6 mutan wajib Bab 5 terdeteksi (PASS–FAIL–PASS).
+- [x] Root-cause record `x0` mutant terdokumentasi.
+- [x] Integrasi RF-ALU slice menjaga antarmuka frozen Bab 4.
+- [x] Memahami jalur kombinasional baru: read-address -> RF read -> ALU.
+- [x] Paket IP mencakup kontrak + model + RTL + TB + SVA + keputusan + bukti.
+- [x] Dapat mereview RTL regfile AI terhadap HDS.
+- [x] Memahami batas klaim Bab 5 (bukan timing closure / ASIC macro sign-off).
